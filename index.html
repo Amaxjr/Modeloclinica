@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Sorriso Pleno</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <span class="navbar__logo">
+        <span class="logo__symbol">◇</span> Sorriso Pleno
+      </span>
+      <nav>
+        <a href="#servicos">Tratamentos</a>
+        <a href="#sobre">Clínica</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#cta" class="btn btn--outline">Agendar consulta</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== HERO — layout dividido ===================== -->
+  <section class="hero" id="hero">
+
+    <!-- Coluna esquerda: título + CTA -->
+    <div class="hero__left">
+      <div class="hero__left-content">
+        <p class="hero__tag">Odontologia de excelência · Salvador, BA</p>
+        <h1 class="hero__title">
+          Confie o seu<br />
+          sorriso a quem<br />
+          <em class="highlight">entende de beleza.</em>
+        </h1>
+        <a
+          href="https://wa.me/5571999999999?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta."
+          target="_blank"
+          class="btn btn--primary btn--lg"
+        >
+          <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.522 5.847L.057 23.882a.5.5 0 0 0 .606.61l6.204-1.63A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.882a9.874 9.874 0 0 1-5.031-1.378l-.36-.214-3.732.98.998-3.642-.235-.374A9.857 9.857 0 0 1 2.118 12C2.118 6.534 6.534 2.118 12 2.118c5.465 0 9.882 4.416 9.882 9.882 0 5.465-4.417 9.882-9.882 9.882z"/>
+          </svg>
+          Agendar pelo WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Coluna direita: painel de números + subtítulo -->
+    <div class="hero__right">
+      <div class="hero__panel">
+        <div class="hero__panel-item">
+          <span class="panel__num">12+</span>
+          <span class="panel__lbl">Anos de experiência</span>
+        </div>
+        <div class="hero__divider"></div>
+        <div class="hero__panel-item">
+          <span class="panel__num">3.200</span>
+          <span class="panel__lbl">Pacientes atendidos</span>
+        </div>
+        <div class="hero__divider"></div>
+        <div class="hero__panel-item">
+          <span class="panel__num">4.9★</span>
+          <span class="panel__lbl">Avaliação média</span>
+        </div>
+        <div class="hero__divider"></div>
+        <div class="hero__panel-item">
+          <span class="panel__num">8</span>
+          <span class="panel__lbl">Especialistas</span>
+        </div>
+      </div>
+      <p class="hero__sub">
+        Tratamentos precisos, ambiente sofisticado e uma equipe que cuida de você com atenção a cada detalhe. Desde 2012 transformando sorrisos em Salvador.
+      </p>
+    </div>
+
+    <div class="hero__scroll-hint">↓</div>
+  </section>
+
+  <!-- ===================== TRATAMENTOS ===================== -->
+  <section class="servicos section" id="servicos">
+    <div class="container">
+      <div class="section__header">
+        <div>
+          <p class="section__tag">O que oferecemos</p>
+          <h2 class="section__title">Tratamentos<br />sob medida.</h2>
+        </div>
+        <p class="section__desc">
+          Cada sorriso é único. Por isso, desenvolvemos planos personalizados com tecnologia
+          de ponta e protocolos internacionais de qualidade.
+        </p>
+      </div>
+
+      <div class="servicos__grid">
+
+        <div class="card">
+          <div class="card__number">01</div>
+          <div class="card__body">
+            <h3 class="card__title">Clareamento Dental</h3>
+            <p class="card__desc">A laser ou com moldeira personalizada. Até 8 tons mais brancos com segurança, conforto e resultado imediato.</p>
+            <span class="card__price">A partir de R$ 350</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__number">02</div>
+          <div class="card__body">
+            <h3 class="card__title">Lentes de Contato</h3>
+            <p class="card__desc">Facetas ultra-finas de porcelana para um sorriso harmonioso, natural e duradouro. Transformação total.</p>
+            <span class="card__price">A partir de R$ 800</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__number">03</div>
+          <div class="card__body">
+            <h3 class="card__title">Implante Dentário</h3>
+            <p class="card__desc">Implantes de titânio com resultado permanente e estética natural. Tecnologia de última geração.</p>
+            <span class="card__price">A partir de R$ 1.800</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__number">04</div>
+          <div class="card__body">
+            <h3 class="card__title">Ortodontia</h3>
+            <p class="card__desc">Aparelhos estéticos ou alinhadores invisíveis para corrigir o posicionamento dos dentes com precisão.</p>
+            <span class="card__price">A partir de R$ 180/mês</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SOBRE ===================== -->
+  <section class="sobre section" id="sobre">
+    <div class="container">
+      <div class="sobre__topo">
+        <div>
+          <p class="section__tag">Nossa clínica</p>
+          <h2 class="section__title">Cuidado que vai<br />além do sorriso.</h2>
+        </div>
+        <div class="sobre__intro">
+          <p>
+            Fundada em 2012 pela Dra. Camila Andrade, a Sorriso Pleno nasceu para unir
+            odontologia de alto nível a um atendimento verdadeiramente humano.
+            Somos referência em estética dental e saúde bucal em Salvador.
+          </p>
+          <p>
+            Cada detalhe do ambiente foi pensado para que você se sinta acolhido, confortável
+            e seguro — do agendamento até o fim do tratamento.
+          </p>
+        </div>
+      </div>
+
+      <!-- Três pilares horizontais -->
+      <div class="sobre__pilares">
+        <div class="pilar">
+          <span class="pilar__icon">◎</span>
+          <h4 class="pilar__title">Tecnologia de ponta</h4>
+          <p class="pilar__desc">Equipamentos modernos para diagnósticos precisos e tratamentos mais rápidos e confortáveis.</p>
+        </div>
+        <div class="pilar">
+          <span class="pilar__icon">◇</span>
+          <h4 class="pilar__title">Equipe especializada</h4>
+          <p class="pilar__desc">Profissionais certificados, em constante atualização, prontos para cuidar do seu sorriso com excelência.</p>
+        </div>
+        <div class="pilar">
+          <span class="pilar__icon">✦</span>
+          <h4 class="pilar__title">Atendimento exclusivo</h4>
+          <p class="pilar__desc">Cada paciente recebe um plano personalizado. Aqui, você nunca é um número — é uma pessoa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DEPOIMENTOS ===================== -->
+  <section class="depoimentos section" id="depoimentos">
+    <div class="container">
+      <div class="section__header">
+        <div>
+          <p class="section__tag">Quem sorriu, voltou</p>
+          <h2 class="section__title">Histórias reais,<br />sorrisos reais.</h2>
+        </div>
+      </div>
+
+      <div class="depoimentos__grid">
+
+        <div class="depoimento">
+          <span class="depoimento__num">01</span>
+          <p class="depoimento__texto">
+            "Fiz o clareamento e fiquei apaixonada com o resultado. A Dra. Camila é extremamente atenciosa e deixou todo o processo muito confortável. Recomendo a todos!"
+          </p>
+          <div class="depoimento__autor">
+            <div class="depoimento__avatar">AS</div>
+            <div>
+              <strong>Ana Santos</strong>
+              <span>Clareamento dental · 2 anos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento">
+          <span class="depoimento__num">02</span>
+          <p class="depoimento__texto">
+            "Coloquei implante aqui e o resultado superou minhas expectativas. Ambiente moderno, equipe super qualificada e um cuidado pós-tratamento excepcional."
+          </p>
+          <div class="depoimento__autor">
+            <div class="depoimento__avatar">JO</div>
+            <div>
+              <strong>João Oliveira</strong>
+              <span>Implante dentário · 3 anos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="depoimento">
+          <span class="depoimento__num">03</span>
+          <p class="depoimento__texto">
+            "Tinha muito medo de dentista, mas na Sorriso Pleno me senti completamente à vontade desde a primeira consulta. Tratamento de ortodontia indo muito bem!"
+          </p>
+          <div class="depoimento__autor">
+            <div class="depoimento__avatar">MC</div>
+            <div>
+              <strong>Mariana Costa</strong>
+              <span>Ortodontia · 1 ano</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA FINAL ===================== -->
+  <section class="cta section" id="cta">
+    <div class="container cta__inner">
+      <div class="cta__texto">
+        <p class="section__tag">Dê o primeiro passo</p>
+        <h2 class="cta__title">Seu sorriso perfeito começa com uma conversa.</h2>
+        <p class="cta__info">
+          <span>Seg–Sex: 8h às 18h &nbsp;·&nbsp; Sáb: 8h às 13h</span>
+          <span>Av. Oceânica, 456 — Ondina, Salvador/BA</span>
+        </p>
+      </div>
+      <a
+        href="https://wa.me/5571999999999?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta."
+        target="_blank"
+        class="btn btn--primary btn--lg"
+      >
+        <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+          <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.553 4.116 1.522 5.847L.057 23.882a.5.5 0 0 0 .606.61l6.204-1.63A11.945 11.945 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.882a9.874 9.874 0 0 1-5.031-1.378l-.36-.214-3.732.98.998-3.642-.235-.374A9.857 9.857 0 0 1 2.118 12C2.118 6.534 6.534 2.118 12 2.118c5.465 0 9.882 4.416 9.882 9.882 0 5.465-4.417 9.882-9.882 9.882z"/>
+        </svg>
+        Falar no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="navbar__logo">
+        <span class="logo__symbol">◇</span> Sorriso Pleno
+      </span>
+      <p>© 2024 Clínica Sorriso Pleno · Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
